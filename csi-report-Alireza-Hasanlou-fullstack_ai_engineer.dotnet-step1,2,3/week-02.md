@@ -195,18 +195,43 @@
 
 ---
 
-### یکشنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### یکشنبه (15-09-1405)
+- **ساعت کاری امروز:** 2:25
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
+#### 📋General AI  Item 1 : Use Gemini text, file, image, model-selection, temporary-chat, Canvas, Guided Learning, and Deep Research features, then record which feature fits each learning or productivity goal 
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/22 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_artificialintelligence-deepresearch-ai-ugcPost-7535221802466185217-xF8Q/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2129457421571539133 |
+
+</div>
+#### 📋 General AI  Item 2 : Conduct a guided Study Mode session with prior-knowledge questions, learner attempts, feedback, and a mastery check, then compare it with direct-answer chat using the same learning goal and criteria 
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) https://t.me/c/5600839427/21 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_ai-studymode-chatgpt-share-7535207746468642816-8W1I/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/hasanlou696/status/2129442962568626426|
+
+</div>
+
+
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+  درباره deepSearch جست و جو کردم که چیه سازو کارش چطوریه بعد یک موضوع انتخاب کردم و با استفاده از این ابزار درموردش یک تحقیق انجام دادم
+  حالت study mode رو در جمنای و chatgpt امتحان کردم به این صورت که یک موضوع انتخاب کردم و سعی کردم در دوحالت معمولی و study mode تست کنم و پاسخ هاشون رو مقایسه کنم 
 
 <br>
 
@@ -218,7 +243,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 16 از 12:17 ساعت |
-| **رضایت کلی** | [XX]% |
+| **مجموع ساعات این هفته** | 16 از 14:42 ساعت |
+| **رضایت کلی** | 85% |
 
 </div>
