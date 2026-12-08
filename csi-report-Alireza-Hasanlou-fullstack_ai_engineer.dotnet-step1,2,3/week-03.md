@@ -65,19 +65,32 @@
 
 ---
 
-### سه‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### سه‌شنبه (17-09-1405)
+- **ساعت کاری امروز:** 2:32
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
+
+
+#### 📋 General AI  item 4 : Run the same question through two deep-research tools, then compare report scope, source selection and quality, citation traceability, and claims that fail source checks
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/30 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_fullstackabraiabrengineerabrdotnet-csabrinternship-share-7535935428445728770-a9_y/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2130170478501261761 |
+
+</div>
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
-
+اول با مدل‌های رایگان، یک پرامپت تخصصی درباره مقایسه Native AOT و R2R + Dynamic PGO در .NET 9 و .NET 10 برای ASP.NET Core رو توی  دو ابزار ChatGPT و Gemini Deep Research اجرا کردم. بعد  خروجی هر دو رو از نظر وسعت گزارش، کیفیت منابع، قابلیت ردیابی ارجاعات و راستی‌آزمایی ادعاها تحلیل کردم که نشان داد Gemini به دلیل عمق بیشتر و شفافیت منابع لینک‌دار عملکرد بهتری داشت. 
+بخشی از داکیومنت مربوط به css رو خوندم و تست کردم 
 <br>
 
 ---
