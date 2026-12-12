@@ -129,7 +129,7 @@
 
 ---
 
-### جمعه (روز-ماه-سال)
+### جمعه (20-09-1405)
 - **ساعت کاری امروز:** 0
 - **رضایت امروز:** 0٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
@@ -146,18 +146,31 @@
 
 ---
 
-### شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### شنبه (21-09-1405)
+- **ساعت کاری امروز:** 2:47
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
+#### 📋 General AI item 1 : Use Gemini files, Canvas, and a reusable Skill to transform a verified brief into an article, email, and social post, then check facts against the brief and record human edits 
 
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/50 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_gemini-geminicanvas-ai-share-7537409857021419520-0w06/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2131644865318654452 |
+
+</div>
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
-
+بدون جلسه
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+خط اول بگو منظورت چه فایل های هست
+فایل‌های اولیه پروژه شامل اطلاعات، محتوا و مستندات موردنیاز رو در Gemini بررسی کردم و بر اساسشون یک بریف تأییدشده آماده کردم.
+با استفاده از Canvas و یک Skill قابل استفاده مجدد، از روی بریف یک مقاله، ایمیل و پست شبکه‌های اجتماعی ساختم.
+در آخر، محتواها رو با بریف تطبیق دادم، صحت اطلاعات رو بررسی کردم و تغییرات و ویرایش‌های انسانی رو ثبت کردم.
+داکیومت css رو کامل خوندم و تموم کردم .
 
 <br>
 
@@ -186,7 +199,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 16 از 2:10 ساعت |
+| **مجموع ساعات این هفته** | 16 از 10:04 ساعت |
 | **رضایت کلی** | [XX]% |
 
 </div>
