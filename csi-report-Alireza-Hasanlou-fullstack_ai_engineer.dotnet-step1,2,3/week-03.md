@@ -1,6 +1,6 @@
 
 
-# گزارش روزانه کارآموزی CS - استپ 1 - هفته 2
+# گزارش روزانه کارآموزی CS - استپ 1,2,3 - هفته 3
 
 ## اطلاعات کارآموز
 
@@ -10,8 +10,8 @@
 | ------------------------- | ----------------- |
 | **نام کارآموز**           | علیرضا حسن لو         |
 | **نام کوردیناتور**        | خانم پروانه علی بیگلو  |
-| **شماره استپ**            | استپ 1      |
-| **لینک سند استپ**         | https://github.com/Alireza-Hasanlou/cs-daily-report-template/blob/main/csi-report-Alireza-Hasanlou-Csharp-step6/week-01.md |
+| **شماره استپ**            | استپ 1,2,3      |
+| **لینک سند استپ**         | https://github.com/Alireza-Hasanlou/cs-daily-report-template/blob/main/csi-report-Alireza-Hasanlou-fullstack_ai_engineer.dotnet-step1%2C2%2C3/week-03.md|
 | **ساعت توافقی هفتگی**     | 16 ساعت         |
 | **قول استپ (ددلاین)**     | 25-09-1405        |
 
@@ -166,7 +166,7 @@
 بدون جلسه
 **گزارش توصیفی:**
 
-خط اول بگو منظورت چه فایل های هست
+
 فایل‌های اولیه پروژه شامل اطلاعات، محتوا و مستندات موردنیاز رو در Gemini بررسی کردم و بر اساسشون یک بریف تأییدشده آماده کردم.
 با استفاده از Canvas و یک Skill قابل استفاده مجدد، از روی بریف یک مقاله، ایمیل و پست شبکه‌های اجتماعی ساختم.
 در آخر، محتواها رو با بریف تطبیق دادم، صحت اطلاعات رو بررسی کردم و تغییرات و ویرایش‌های انسانی رو ثبت کردم.
@@ -176,18 +176,41 @@
 
 ---
 
-### یکشنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### یکشنبه (22-09-1405)
+- **ساعت کاری امروز:** 3:15
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
+#### 📋 Frontend item 1 :Apply CSS selectors, inheritance, units, colors, typography, spacing, borders, and the box model (CSS Tutorial, CSS Reference)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/53|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_dotnet-fullstack-frontend-share-7537749820879372288-w1MO/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2131986120796000681 |
+
+</div>
+#### 📋 Step3 Task 8 :Produce a Verified Content Pack
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | https://t.me/c/5600839427/54|
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_ai-artificialintelligence-fullstackaiengineer-share-7537785410324746240-p8Hg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/hasanlou696/status/2132020348128563455|
+
+</div>
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+ برای تکمیل بخش css پست نوشتم و منتشر کردم 
+ مستندات پروژه  را به یک بسته محتوایی شامل مقاله، ایمیل و پست شبکه‌های اجتماعی تبدیل کردم. هدف، یادگیری تولید محتوای متناسب با مخاطبان مختلف با کمک هوش مصنوعی و بر اساس اطلاعات معتبر بود. همچنین صحت ادعاها را بررسی کردم و اصلاحات انسانی را برای جلوگیری از انتشار اطلاعات نادرست ثبت کردم.
 
 <br>
 
@@ -199,7 +222,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 16 از 10:04 ساعت |
-| **رضایت کلی** | [XX]% |
+| **مجموع ساعات این هفته** | 13:19 از 16 ساعت |
+| **رضایت کلی** | 100% |
 
 </div>
