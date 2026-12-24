@@ -90,17 +90,29 @@
 ---
 
 ### پنج‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
+- **ساعت کاری امروز:** 2:43
+- **رضایت امروز:** 80٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+
+
+#### 📋 StudyItem 1 : C# book, chapter 9 : Delegates, Lambdas and Events
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/95 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_csharp-dotnet-programming-ugcPost-7541899614657048578-8s4R/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2136135650047115758 |
+
+</div>
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
-
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+امروز کتاب سی شارپ رو تموم کردم که درمورد Event ها  اولش یکم برام گنگ بود مطالب ولی وقتی مثال هاش رو اجرا کردم  کم کم برام جا افتاد 
 
 <br>
 
@@ -163,7 +175,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 3:05 از 16 ساعت |
+| **مجموع ساعات این هفته** | 5:48 از 16 ساعت |
 | **رضایت کلی** | [XX]% |
 
 </div>
