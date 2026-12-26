@@ -136,17 +136,41 @@
 ---
 
 ### شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
+- **ساعت کاری امروز:** 4:15
 - **رضایت امروز:** [XX]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
 
+#### 📋 ASP.NET Core item 1 : Identify the purpose, project structure, and development workflow of ASP.NET Core
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/106 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_csharp-dotnet-aspnetcore-share-7542463776806039552-1LCr/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2136699599620317665 |
+
+</div>
+
+#### 📋  ASP.NET Core item 2 : Explain application startup and create a first running web application
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/107 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_dotnet-aspnetcore-kestrel-share-7542496419786612737-yGh3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2136732225383420057 |
+
+</div>
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
-
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+یک پست برای فصل اول کتاب نوشتم که درمورد Http Response , Http Request بود
+ فصل دوم و سوم کتاب ASP.NET Core in Action - 3rd- Andrew Lock رو خوندم  که توی فصل دوم در بیشتر در مورد  شناخت asp net core  ، معماریش و الگو های توسعه  و انواع وب سرور صحبت کرده بود که بخشی که درمورد انواع وب سرور ها بود بنظرم مهم اومد و براش یک پست نوشتم .
+ فصل سوم هم در مورد اجزای پروژه asp net core و ساختار پروژه و نحوه ی اجرای برنامه و ایجاد اولین برنامه وب صحبت کرده بود  
 
 <br>
 
@@ -175,7 +199,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 9:23 از 16 ساعت |
+| **مجموع ساعات این هفته** | 13:38 از 16 ساعت |
 | **رضایت کلی** | [XX]% |
 
 </div>
