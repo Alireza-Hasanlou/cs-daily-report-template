@@ -181,13 +181,39 @@
 - **رضایت امروز:** [XX]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
 
+#### 📋 General Ai item 1 : Open the Microsoft: Middleware article assigned in this step in two available browser assistants. In fresh conversations, give both assistants the same source-bounded prompt set: summarize the pipeline, explain Use, Run, and short-circuiting, predict the request and response log order, and conduct a three-question quiz that asks one question at a time and checks each answer against a named article section. Record the page or tab context each assistant can access, verify substantive claims against the article, inspect any source links before relying on them, and correct unsupported answers (Copilot in Edge, Gemini in Chrome, Gemini source links, Lateral reading)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/114 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_gemini-microsoftcopilot-ai-share-7542823987031138304-fMjR/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2137061360651342283|
+
+</div>
+
+#### 📋 ASP.NET Core item 3 : Trace a request through the middleware pipeline and explain why middleware order changes behavior
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/118 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_csharp-dotnet-aspnetcore-ugcPost-7542978420314615808-BNFr/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2137214677210087544 |
+
+</div>
+
+
 **جلسات:**
 
 (یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+آیتم اول General ai رو انجام دادم که باید از دستیار های مرورگر استفاده میکردی و یک مقاله که مربوط به middleware ها بود باز میکردی ازش میخواستی خلاصه کنه و توضیح بده که با کوپایلوت این کار رو انجام دادم و یک پست براش نوشتم .
+فصل چهارم کتاب asp net core رو خودم که درمورد middleware ها بود و یک مقاله از ماکروسافت هم بود در مورد این موضوع که اون رو هم مطالعه کردم و یک پست هم برای این موضوع نوشتم و منتشر کردم 
 
 <br>
 
