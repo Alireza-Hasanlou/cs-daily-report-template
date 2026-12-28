@@ -177,9 +177,9 @@
 ---
 
 ### یکشنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+- **ساعت کاری امروز:** 3:35
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
 
 #### 📋 General Ai item 1 : Open the Microsoft: Middleware article assigned in this step in two available browser assistants. In fresh conversations, give both assistants the same source-bounded prompt set: summarize the pipeline, explain Use, Run, and short-circuiting, predict the request and response log order, and conduct a three-question quiz that asks one question at a time and checks each answer against a named article section. Record the page or tab context each assistant can access, verify substantive claims against the article, inspect any source links before relying on them, and correct unsupported answers (Copilot in Edge, Gemini in Chrome, Gemini source links, Lateral reading)
 
@@ -208,7 +208,7 @@
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
 
@@ -225,7 +225,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 13:38 از 16 ساعت |
-| **رضایت کلی** | [XX]% |
+| **مجموع ساعات این هفته** | 17:13 از 16 ساعت |
+| **رضایت کلی** | 100% |
 
 </div>
