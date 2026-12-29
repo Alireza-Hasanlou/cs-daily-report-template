@@ -1,6 +1,6 @@
 
 
-# گزارش روزانه کارآموزی CS - استپ 4 - هفته 2
+# گزارش روزانه کارآموزی CS - استپ 4 - هفته 3
 
 ## اطلاعات کارآموز
 
@@ -66,17 +66,40 @@
 ---
 
 ### سه‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+- **ساعت کاری امروز:** 2:27
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
 
+#### 📋Task 8: At least 10 days before your deadline, start coordinating and scheduling your live presentation session as the final task of this step.For more details about the live presentation, please check "Delivering an Online Presentation".
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/126 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/events/7543553268438978560/?viewAsMember=true |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/hasanlou696/status/2137789033132511711|
+
+</div>
+
+#### 📋 Study Item 2 : Asynchronous programming with async and await
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/127 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_csharp-dotnet-asyncprogramming-share-7543593283801739264-nEmx/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA|
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | https://x.com/hasanlou696/status/2137828680898629968|
+
+</div>
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه 
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+ برای ارائه آنلاین برنامه ریزی کردم و براش پست نوشتم و منتشر کردم . مقاله مربوط به برنامه نویسی ناهمزمان رو کامل خوندم و براش یک پست نوشتم و منتشر کردم 
 
 <br>
 
@@ -173,7 +196,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 3:30 از 16 ساعت |
-| **رضایت کلی** | [XX]% |
+| **مجموع ساعات این هفته** | 5:57 از 16 ساعت |
+| **رضایت کلی** | 100% |
 
 </div>
