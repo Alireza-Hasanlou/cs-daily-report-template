@@ -65,7 +65,7 @@
 
 ---
 
-### سه‌شنبه (روز-ماه-سال)
+### سه‌شنبه (08-10-1405)
 - **ساعت کاری امروز:** 2:27
 - **رضایت امروز:** 100٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
@@ -105,7 +105,7 @@
 
 ---
 
-### چهارشنبه (روز-ماه-سال)
+### چهارشنبه (09-10-1405)
 - **ساعت کاری امروز:** 3:35
 - **رضایت امروز:** 100٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
@@ -116,9 +116,9 @@
 
 | شبکه اجتماعی | لینک |
 | --- | --- |
-| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) | |
-| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) | |
-| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) | |
+| ![تلگرام](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/telegram-icon.svg) |https://t.me/c/5600839427/137 |
+| ![لینکدین](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/linkedin-icon.svg) |https://www.linkedin.com/posts/alireza-hasanlou%F0%9F%87%AE%F0%9F%87%B7-3528b7288_fullstackabraiabrengineerabrdotnet-csabrinternship-share-7544082797830000641-veZv/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXmjC4Bgo7zchLh1HyMZpoBmE5kxKhyJRA |
+| ![توییتر](https://raw.githubusercontent.com/cs-internship/cs-daily-report-template/refs/heads/main/images/twitter-icon.svg) |https://x.com/hasanlou696/status/2138329259819381034 |
 
 </div>
 
@@ -134,18 +134,18 @@
 
 ---
 
-### پنج‌شنبه (روز-ماه-سال)
-- **ساعت کاری امروز:** xx
-- **رضایت امروز:** [XX]٪
-- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [بله / خیر]
+### پنج‌شنبه (10-10-1405)
+- **ساعت کاری امروز:** 3:10
+- **رضایت امروز:** 100٪
+- **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** خیر
 
 **جلسات:**
 
-(یک پاراگراف کوتاه درباره‌ی جلسه‌های آن روز؛ اگر جلسه‌ای نبود بنویسید: بدون جلسه)
+بدون جلسه
 
 **گزارش توصیفی:**
 
-(چند خط توضیح پیوسته درباره‌ی کاری که امروز انجام دادید؛ نه فقط فهرست کارها)
+تسک 4 رو انجام دادم .بخش اولیه بک‌اند رو پیاده‌سازی کردم و برنامه رو اجرا و APIها رو تست کردم. همچنین اندپوینت اطلاعات محصول رو ساختم، دستورالعمل اجرای پروژه رو به README اضافه کردم و اسکرین‌شات خروجی رو گرفتم.
 
 <br>
 
@@ -208,7 +208,7 @@
 
 | معیار ارزیابی | مقدار |
 | --- | --- |
-| **مجموع ساعات این هفته** | 9:32 از 16 ساعت |
+| **مجموع ساعات این هفته** | 12:42 از 16 ساعت |
 | **رضایت کلی** | 100% |
 
 </div>
